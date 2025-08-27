@@ -1,0 +1,63 @@
+[
+  {
+    "id": "3a7e1ed5-9c8b-4f5d-b8e2-d70c95f87a31",
+    "title": "Frontend Developer",
+    "excerpt": "React/TypeScript/TailwindCSS",
+    "level": "Mid"
+  },
+  {
+    "id": "8b46c0d2-7a29-4f15-9f3e-e65d22b843a9",
+    "title": "Backend Engineer",
+    "excerpt": "Node.js/Express/MongoDB",
+    "level": "Senior"
+  },
+  {
+    "id": "5c71f0a8-1e9d-4b3f-b672-89d8c1f5e3a0",
+    "title": "Full Stack Developer",
+    "excerpt": "JavaScript/React/Python/Django",
+    "level": "Mid"
+  },
+  {
+    "id": "2d9e3c1b-6f47-4a58-9e05-7d1b8c3a2e0f",
+    "title": "Mobile App Developer",
+    "excerpt": "React Native/Firebase",
+    "level": "Junior"
+  },
+  {
+    "id": "1a4b8c7d-5e2f-4a3b-9d8c-7f6e5d4c3b2a",
+    "title": "DevOps Engineer",
+    "excerpt": "AWS/Docker/Kubernetes/CI/CD",
+    "level": "Senior"
+  },
+  {
+    "id": "6f4e3d2c-1b5a-4d3e-8f7g-6h5j4k3l2m1n",
+    "title": "UI/UX Designer",
+    "excerpt": "Figma/Adobe XD/Prototyping",
+    "level": "Mid"
+  },
+  {
+    "id": "9a8b7c6d-5e4f-3g2h-1i9j-8k7l6m5n4o3p",
+    "title": "Data Scientist",
+    "excerpt": "Python/R/TensorFlow/PyTorch",
+    "level": "Lead"
+  },
+  {
+    "id": "2q1w3e4r-5t6y-7u8i-9o0p-1a2s3d4f5g6h",
+    "title": "Web Development Intern",
+    "excerpt": "HTML/CSS/JavaScript Basics",
+    "level": "Intern"
+  },
+  {
+    "id": "7j8k9l0m-1n2b-3v4c-5x6z-7a8s9d0f1g2h",
+    "title": "QA Engineer",
+    "excerpt": "Manual Testing/Selenium/Cypress",
+    "level": "Junior"
+  },
+  {
+    "id": "3h4j5k6l-7m8n-9b0v-1c2x-3z4a5s6d7f8g",
+    "title": "Technical Project Manager",
+    "excerpt": "Agile/Scrum/Jira/Software Development",
+    "level": "Lead"
+  }
+]
+
